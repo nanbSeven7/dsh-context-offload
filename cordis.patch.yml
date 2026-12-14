@@ -1,0 +1,5 @@
+# dsh-context-offload 的 bundle patch。
+# 挂载顺序无关：本插件只注册 tools/post-execute 监听器，不提供服务。
+- insert:
+    - id: context-offload
+      name: dsh-context-offload
